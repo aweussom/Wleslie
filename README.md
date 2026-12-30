@@ -1,7 +1,7 @@
-# TommyLeslie
+# Wleslie
 
-**[Download TommyLeslie for Windows (TommyLeslie-Setup.exe, 4 MB)](https://github.com/aweussom/TommyLeslie/releases/latest/download/TommyLeslie-Setup.exe)**,
-or [all the Tommy instruments at once](https://github.com/aweussom/TommyCommon/releases/latest/download/TommyInstruments-Setup.exe) (a small installer that lets you tick the ones you want and fetches them).
+**[Download Wleslie for Windows (TommyLeslie-Setup.exe, 4 MB)](https://github.com/aweussom/Wleslie/releases/latest/download/TommyLeslie-Setup.exe)**,
+or [all the W instruments at once](https://github.com/aweussom/Wcommon/releases/latest/download/TommyInstruments-Setup.exe) (a small installer that lets you tick the ones you want and fetches them).
 Windows 10 or 11, 64-bit; it installs the VST3 plug-in where every host looks for it. Windows may say the installer is from an
 unknown publisher (it is not code-signed): click *More info*, then *Run anyway*. Uninstall it under *Settings > Apps*.
 
@@ -37,9 +37,9 @@ The folder belongs in `instruments/effects/`, beside `instruments/common`, whose
 pwsh -File common\build.ps1 effects\TommyLeslie -Test
 ```
 
-`source/Rotary.h` is the cabinet (TommyOrgan uses it too: test both after a change), `engine/` the code from others (`CREDITS.md`).
+`source/Rotary.h` is the cabinet (Worgan uses it too: test both after a change), `engine/` the code from others (`CREDITS.md`).
 
-TommyOrgan has this speaker built in, so an organ from there needs no TommyLeslie. Open work: `TODO.md`. Tried and dropped: `TODONT.md`.
+Worgan has this speaker built in, so an organ from there needs no Wleslie. Open work: `TODO.md`. Tried and dropped: `TODONT.md`.
 
 ## Privacy policy
 

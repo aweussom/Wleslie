@@ -10,7 +10,7 @@ target_include_directories(rotor PUBLIC engine)
 
 juce_add_binary_data(TommyAssets SOURCES "${TOMMY_COMMON}/assets/fonts/Inter-Regular.ttf"
   "${TOMMY_COMMON}/assets/fonts/Inter-Medium.ttf" "${TOMMY_COMMON}/assets/fonts/Inter-SemiBold.ttf")
-juce_add_plugin(TommyLeslie PRODUCT_NAME "TommyLeslie" COMPANY_NAME "Aweussom" BUNDLE_ID "com.aweussom.TommyLeslie"
+juce_add_plugin(TommyLeslie PRODUCT_NAME "Wleslie" COMPANY_NAME "Aweussom" BUNDLE_ID "com.aweussom.TommyLeslie"
   PLUGIN_MANUFACTURER_CODE Awsm PLUGIN_CODE TmLs FORMATS VST3 VST3_CATEGORIES Fx Modulation
   IS_SYNTH FALSE NEEDS_MIDI_INPUT TRUE NEEDS_MIDI_OUTPUT FALSE IS_MIDI_EFFECT FALSE EDITOR_WANTS_KEYBOARD_FOCUS FALSE COPY_PLUGIN_AFTER_BUILD FALSE)
 
@@ -28,4 +28,4 @@ FetchContent_Declare(Catch2 GIT_REPOSITORY https://github.com/catchorg/Catch2.gi
 FetchContent_MakeAvailable(Catch2)
 add_executable(Tests tests/LeslieTests.cpp "${TOMMY_COMMON}/tests/Main.cpp")
 target_link_libraries(Tests PRIVATE Effect Catch2::Catch2)
-target_compile_definitions(Tests PRIVATE JucePlugin_Name="TommyLeslie" JUCE_STANDALONE_APPLICATION=0 JUCE_MODAL_LOOPS_PERMITTED=1)
+target_compile_definitions(Tests PRIVATE JucePlugin_Name="Wleslie" JUCE_STANDALONE_APPLICATION=0 JUCE_MODAL_LOOPS_PERMITTED=1)

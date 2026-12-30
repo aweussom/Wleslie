@@ -99,7 +99,7 @@ void PluginEditor::paint (juce::Graphics& g)
     g.fillAll (background);
     g.setColour (text);
     g.setFont (juce::FontOptions (22.0f, juce::Font::bold));
-    g.drawText ("TOMMYLESLIE", kMargin, 18, 300, 26, juce::Justification::centredLeft);
+    g.drawText ("WLESLIE", kMargin, 18, 300, 26, juce::Justification::centredLeft);
     g.setColour (dim);
     g.setFont (juce::FontOptions (13.0f));
     g.drawText ("Rotary speaker: valve amplifier, horn and drum.", kMargin, 44, 460, 18, juce::Justification::centredLeft);
